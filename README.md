@@ -10,6 +10,7 @@
 - 🛡️ I build **security & detection tooling**: XDR/SIEM pipelines, anomaly detection, mail-server hardening
 - 🐧 I run **Linux infrastructure** day to day: RHEL / Rocky / Alma / Ubuntu / Debian / Arch / Gentoo
 - 🤖 I wire **AI agents into real ops work**: bug-hunting labs, agent orchestration, automation
+- 🌐 Portfolio: [**me.netflowhub.sbs**](https://me.netflowhub.sbs)
 - 🐍 Most of my code is **Python**, with TypeScript/JavaScript for web consoles
 
 ### 🧰 Stack
@@ -35,6 +36,7 @@
 
 | Project | What it does | Lang |
 |---|---|---|
+| 🚀 [**zdd-fleet**](https://github.com/Yad-Tazheh/zdd-fleet) | A crew of AI coding agents (agy, omp, dsh) with Claude Code as the boss: sandboxed workers take GitHub issues and ship PRs | Python |
 | 🎯 [**hunter-harness**](https://github.com/Yad-Tazheh/hunter-harness) | Sealed lab for AI-assisted bug hunting: Burp + Claude Code + agents | JS |
 | 🖥️ [**servctl-tui**](https://github.com/Yad-Tazheh/servctl-tui) | TUI control plane for routine Linux server admin | Python |
 | 📊 [**claude-session-stats**](https://github.com/Yad-Tazheh/claude-session-stats) | Stats and insights from Claude Code sessions | TS |
