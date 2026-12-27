@@ -37,6 +37,7 @@
 | Project | What it does | Lang |
 |---|---|---|
 | 🚀 [**zdd-fleet**](https://github.com/Yad-Tazheh/zdd-fleet) | A crew of AI coding agents (agy, omp, dsh) with Claude Code as the boss: sandboxed workers take GitHub issues and ship PRs | Python |
+| 📧 [**icewarp-skill**](https://github.com/Yad-Tazheh/icewarp-skill) | Unofficial Claude skill for running IceWarp mail servers | HTML |
 | 🎯 [**hunter-harness**](https://github.com/Yad-Tazheh/hunter-harness) | Sealed lab for AI-assisted bug hunting: Burp + Claude Code + agents | JS |
 | 🖥️ [**servctl-tui**](https://github.com/Yad-Tazheh/servctl-tui) | TUI control plane for routine Linux server admin | Python |
 | 📊 [**claude-session-stats**](https://github.com/Yad-Tazheh/claude-session-stats) | Stats and insights from Claude Code sessions | TS |
